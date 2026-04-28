@@ -1,4 +1,2 @@
 devops
-smugj
-Likhith
-epcer
+Likihth
